@@ -9,13 +9,16 @@ app.disable('x-powered-by');
 
 //Midderware (procesa todas las peticiones antes de llegar a sus metodos)
 app.use(express.json()); // Hace exactamente lo mismo que el midderware de abajo
-console.log("git");
+console.log("git de");
+for (let i = 0; i <= 100; i++) {
+    console.log(i);
+}
 
 // app.use((req, res, next) => {
 //     //tracker la request a la base de datos
 //     //revisar si el usuario tiene cookies
 //     //next(); //si no se pone el next no deja continuar su camino a la petición
-    
+
 //     if(req.method != 'POST') return next();
 //     if(req.headers['content-type'] != 'application/json') return next();
 
