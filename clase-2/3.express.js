@@ -9,6 +9,7 @@ app.disable('x-powered-by');
 
 //Midderware (procesa todas las peticiones antes de llegar a sus metodos)
 app.use(express.json()); // Hace exactamente lo mismo que el midderware de abajo
+console.log("git");
 
 // app.use((req, res, next) => {
 //     //tracker la request a la base de datos
