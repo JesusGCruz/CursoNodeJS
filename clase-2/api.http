@@ -1,0 +1,17 @@
+### Recuperar la información del panque de nuez
+GET http://localhost:3000/store/panque-nuez
+
+### Crear un nuevo producto
+
+POST http://localhost:3000/store
+Content-Type: application/json
+
+{
+    "data": {
+        "name": "Panqué",
+        "flavor": "Marmol",
+        "brand": "BIMBO",
+        "content": 280,
+        "price": 48
+    }
+}
